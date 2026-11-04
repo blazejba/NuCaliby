@@ -161,6 +161,9 @@ make metrics ROW=motif_sira
 
 The supplied SLURM launchers use a generic partition named `gpu`; change that name if your cluster uses another GPU partition. Design and folding each request one GPU, 8 CPU cores, and 64 GB of system memory. A GPU with at least 16 GB of memory is sufficient for typical monomer design; ColabFold requirements depend on sequence length.
 
+### Experimental testing
+The input PDB files used for experimental testing can be found in `assets/wetlab`. The corresponding designed nucleotide and amino acid sequences are provided in `assets/wetlab/sequences.csv`.
+
 ## Build the training dataset
 
 Install the preprocessing dependencies. AtomWorks is pinned because its data representation is part of the reproducibility contract:
